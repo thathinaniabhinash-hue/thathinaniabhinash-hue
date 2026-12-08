@@ -91,13 +91,6 @@ A computer vision-based system designed to recognize Indian Sign Language hand g
 
 ---
 
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=thathinaniabhinash-hue&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=thathinaniabhinash-hue&layout=compact&theme=tokyonight)
-
----
 
 ## 🤝 Connect With Me
 
