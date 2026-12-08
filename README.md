@@ -61,6 +61,7 @@ A computer vision-based system designed to recognize Indian Sign Language hand g
 
 **Technologies:** Python | OpenCV | MediaPipe | Machine Learning
 
+
 ##  Certifications
 
 - Google Data Analytics Professional Certificate
@@ -79,7 +80,7 @@ A computer vision-based system designed to recognize Indian Sign Language hand g
 - Data Analytics and Visualization
 - Agentic AI
 - Full-Stack Software Development
-- 
+  
 
 ##  Career Interests
 
