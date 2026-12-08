@@ -88,11 +88,20 @@ A computer vision-based system designed to recognize Indian Sign Language hand g
 - Software Development
 - Artificial Intelligence & Machine Learning
 
-##  Let's Connect
-
-- GitHub: https://github.com/thathinaniabhinash-hue
-- LinkedIn: https://www.linkedin.com/in/abhinash-thathinani-3013ab32b
 
 ---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=thathinaniabhinash-hue&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=thathinaniabhinash-hue&layout=compact&theme=tokyonight)
+
+---
+
+## 🤝 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/abhinash-thathinani-3013ab32b/
+- GitHub: https://github.com/thathinaniabhinash-hue
 
  Thanks for visiting my profile!
