@@ -61,6 +61,25 @@ A computer vision-based system designed to recognize Indian Sign Language hand g
 
 **Technologies:** Python | OpenCV | MediaPipe | Machine Learning
 
+##  Certifications
+
+- Google Data Analytics Professional Certificate
+- ChatGPT & Excel Specialization
+- SAP Analytics Cloud Learning
+
+##  Achievements
+
+- Participated in Webathon 3.0 and Technovista 2K25 at VNR VJIET.
+- Participated in the Generative AI Hackathon at KGR College.
+- Worked on practical AI, Machine Learning and Software Development projects.
+
+##  Currently Learning
+
+- Advanced Machine Learning
+- Data Analytics and Visualization
+- Agentic AI
+- Full-Stack Software Development
+- 
 
 ##  Career Interests
 
